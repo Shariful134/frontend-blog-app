@@ -26,6 +26,7 @@ import {
   SheetTrigger,
 } from '@/components/ui/sheet';
 import Link from 'next/link';
+import { ModeToggle } from './ModeToggle';
 interface MenuItem {
   title: string;
   url: string;
@@ -166,6 +167,7 @@ const Navbar1 = ({
 
           <div className="flex gap-2">
             <div className="flex gap-2">
+              <ModeToggle></ModeToggle>
               <Button
                 variant="outline"
                 render={<Link href={auth.login.url} />}
