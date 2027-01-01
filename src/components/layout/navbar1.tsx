@@ -71,10 +71,10 @@ const Navbar1 = ({
       url: '/Blogs',
       items: [
         {
-          title: 'Funny',
+          title: 'All Blogs',
           description: 'The latest industry news, updates, and info',
           icon: <Book className="size-5 shrink-0" />,
-          url: '/funny',
+          url: '/all-blogs',
         },
         {
           title: 'Serious',

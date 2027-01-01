@@ -1,7 +1,8 @@
-export default function AboutLayout(children: React.ReactNode) {
+export default async function AboutLayout(children: React.ReactNode) {
+  await new Promise((resolve) => setTimeout(resolve, 4000));
+  throw new Error('Something went wrong');
   return (
     <div>
-      children
       <h1>This is About page</h1>
     </div>
   );
